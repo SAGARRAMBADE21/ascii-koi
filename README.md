@@ -91,3 +91,7 @@ Every repository in the family has the topic [`ascii-koi`](https://github.com/to
 ## License
 
 MIT. Fork it, theme it, put it on your stream. If the pond made you smile, **⭐ star the repo** so the next person finds it too.
+
+## Deploy
+
+This fork deploys to XO Launchpad: every push to `main` builds the Dockerfile on GitHub Actions and ships a new release.
